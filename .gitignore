@@ -1,11 +1,6 @@
-# Gradle
-/.gradle/
-/build/
-
-# IntelliJ
-/.idea/
-*.iml
-
-# OS files
-.DS_Store
-Thumbs.db
+target/
+.idea/
+*.class
+.settings/
+.classpath
+.project
